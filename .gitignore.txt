@@ -1,0 +1,60 @@
+# Archivos de configuración de usuario
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Archivos de compilación y binarios
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+*.cache
+*.log
+
+# Archivos de configuración de entorno
+launchSettings.json
+appsettings*.json
+
+# Archivos generados por NuGet
+*.nupkg
+*.snupkg
+*.nuspec
+*.targets
+*.props
+*.csproj.nuget.*
+
+# Archivos de configuración de VS Code
+.vscode/
+
+# Archivos de sistema
+
+build/web/assets/img/productos/
+
+
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Archivos de sistema operativo
+.DS_Store
+*.swp
+
+# Archivos de Tomcat/GlassFish
+build/
+*.bak
+*.class
+
+# Archivos de imagen muy pesados o innecesarios
+build/web/assets/img/productos/*.jpg
+build/web/assets/img/productos/*.png
+
+# Archivos de seguridad o tokens
+*.pem
+*.key
+*.crt
+*.env
+
+**/bin/
+**/obj/
